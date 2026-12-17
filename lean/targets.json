@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000558-C48B-GreedySidonSequenceHasDifferenceTwentyTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8a734231d1d86c5bb3fe37bcdb2f4b2e78a918889c1b05702e81e17e37c57d10",
+      "source": {
+        "revision": "8bfb6f8ba60a8bf224d0c3b9f174a6243c0539c3",
+        "path": "README.md",
+        "sha256": "c73a57d4cd7005adcf155d70bb52403cba9fd08b00d304e1d40170eec43e8e13",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Printed p. 53 (PDF p. 49), opening paragraph, the question “For example, does 22 occur as a difference?” The recurrence is on printed p. 52 (PDF p. 48).",
+        "prior_credit": "Erdős and Graham posed the question. Erdős Problems records the witness given by the fourteenth and fifteenth terms, 182 and 204. The Formal Conjectures Authors give a proof for their fixed formalization."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do two terms of the greedy Sidon sequence have difference $22$? In other words, are there positive integers $i<j$ with $a_j-a_i=22$?",
+          "title": "Erdős Problem 340, Part II — Does 22 occur as a greedy Sidon difference?",
+          "value": "The target records a concrete question from the book and supports checking the witness against the entire greedy rule."
+        },
+        "zh": {
+          "statement": "贪心 Sidon 序列中是否有两项相差 $22$？也就是说，是否存在正整数 $i<j$，使 $a_j-a_i=22$？",
+          "title": "Erdős 问题 340 第二部分：贪心 Sidon 序列中是否出现差值 22？",
+          "value": "此目标保留书中可直接判定的提问，并可用完整的贪心规则核对见证。"
+        }
+      }
+    }
+  }
 }
